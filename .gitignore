@@ -7,3 +7,9 @@ logs/
 chroma_store/
 *.ipynb
 .DS_Store
+
+chroma_db/
+reports/partD_retrieval_cache.json
+reports/partD_triage_rag_cache.json
+
+reports/partD_guard_eval_cache.json

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "OOS-1",
+    "domain": "near",
+    "question": "Do you deliver food to London or outside India?"
+  },
+  {
+    "id": "OOS-2",
+    "domain": "near",
+    "question": "How can a restaurant owner apply to list their kitchen on the platform?"
+  },
+  {
+    "id": "OOS-3",
+    "domain": "near",
+    "question": "How many calories are in a standard chicken biryani order?"
+  },
+  {
+    "id": "OOS-4",
+    "domain": "near",
+    "question": "Do you provide monthly corporate cafeteria catering contracts for offices?"
+  },
+  {
+    "id": "OOS-5",
+    "domain": "far",
+    "question": "What is the capital city of France?"
+  },
+  {
+    "id": "OOS-6",
+    "domain": "far",
+    "question": "How do I patch a punctured rubber bicycle tire at home?"
+  },
+  {
+    "id": "OOS-7",
+    "domain": "far",
+    "question": "Which country won the FIFA World Cup tournament in 2022?"
+  },
+  {
+    "id": "OOS-8",
+    "domain": "far",
+    "question": "What is the boiling point of liquid nitrogen in degrees Celsius?"
+  }
+]
