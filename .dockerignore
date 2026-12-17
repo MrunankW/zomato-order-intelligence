@@ -1,0 +1,13 @@
+.git/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+logs/
+chroma_db/
+chroma_store/
+reports/partD_*_cache.json
+*.ipynb
+.DS_Store
